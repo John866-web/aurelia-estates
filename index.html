@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aurelia Estates - Discover exceptional luxury properties, premium residences and extraordinary architectural spaces.">
+
+    <meta name="keywords" content="Luxury Real Estate, Premium Properties, Luxury Homes, Real Estate Agency">
+
+    <meta name="author" content="Aurelia Estates">
+
+    <meta name="theme-color" content="#10100f">
+
+    <title>Aurelia Estates | Discover Exceptional Living</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+
+        <div class="loader-content">
+
+            <span class="loader-logo">AURELIA</span>
+
+            <div class="loader-line">
+                <span></span>
+            </div>
+
+            <p>DISCOVER EXCEPTIONAL LIVING</p>
+
+        </div>
+
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+
+        <div class="container header-container">
+
+            <a href="#home" class="brand-logo">
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-building"></i>
+                </span>
+
+                <span class="logo-text">
+                    AURELIA
+                    <small>ESTATES</small>
+                </span>
+
+            </a>
+
+            <nav class="main-navigation" id="mainNavigation">
+
+                <a href="#home" class="nav-link active">Home</a>
+
+                <a href="#properties" class="nav-link">Properties</a>
+
+                <a href="#about" class="nav-link">About Us</a>
+
+                <a href="#neighborhoods" class="nav-link">Locations</a>
+
+                <a href="#services" class="nav-link">Services</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+
+                    <i class="fa-regular fa-moon"></i>
+
+                </button>
+
+                <a href="#contact" class="header-contact-btn">
+
+                    Let's Talk
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+
+                    <span></span>
+                    <span></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+
+            <div class="hero-background">
+
+                <img
+                    src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2400&q=90"
+                    alt="Luxury modern architectural residence"
+                    class="hero-image"
+                >
+
+            </div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="hero-eyebrow">
+
+                        <span class="eyebrow-line"></span>
+
+                        <span>THE ART OF EXCEPTIONAL LIVING</span>
+
+                    </div>
+
+                    <h1 class="hero-title">
+
+                        Find Your
+
+                        <span>Extraordinary</span>
+
+                        Place.
+
+                    </h1>
+
+                    <p class="hero-description">
+
+                        Discover a world of extraordinary residences,
+                        timeless architecture and exceptional spaces
+                        curated for the way you deserve to live.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#properties" class="btn btn-primary">
+
+                            Explore Properties
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a href="#about" class="btn btn-outline">
+
+                            Discover Our Story
+
+                        </a>
+
+                    </div>
+
+                    <div class="hero-bottom-info">
+
+                        <div class="hero-stat">
+
+                            <h3>1,200<span>+</span></h3>
+
+                            <p>Premium Properties</p>
+
+                        </div>
+
+                        <div class="hero-stat-divider"></div>
+
+                        <div class="hero-stat">
+
+                            <h3>850<span>+</span></h3>
+
+                            <p>Happy Clients</p>
+
+                        </div>
+
+                        <div class="hero-stat-divider"></div>
+
+                        <div class="hero-stat">
+
+                            <h3>15<span>+</span></h3>
+
+                            <p>Years Experience</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-side-label">
+
+                    <span>EST. 2010</span>
+
+                    <span class="side-label-line"></span>
+
+                    <span>EXCLUSIVE REAL ESTATE</span>
+
+                </div>
+
+            </div>
+
+            <a href="#properties" class="scroll-indicator">
+
+                <span>SCROLL TO EXPLORE</span>
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+            </a>
+
+        </section>
+
+        <!-- PROPERTY SEARCH SECTION -->
+        <section class="search-section" id="propertySearch">
+
+            <div class="container">
+
+                <div class="property-search-wrapper">
+
+                    <div class="search-heading">
+
+                        <span>FIND YOUR PLACE</span>
+
+                        <h2>Let's Find Your Dream Home</h2>
+
+                    </div>
+
+                    <form class="property-search-form" id="propertySearchForm">
+
+                        <div class="search-field">
+
+                            <label for="searchLocation">Location</label>
+
+                            <div class="field-input">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                <input
+                                    type="text"
+                                    id="searchLocation"
+                                    placeholder="Enter city or location"
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <div class="search-field">
+
+                            <label for="propertyType">Property Type</label>
+
+                            <div class="field-input">
+
+                                <i class="fa-solid fa-house"></i>
+
+                                <select id="propertyType">
+
+                                    <option value="all">All Properties</option>
+
+                                    <option value="villa">Luxury Villa</option>
+
+                                    <option value="apartment">Apartment</option>
+
+                                    <option value="penthouse">Penthouse</option>
+
+                                    <option value="house">Independent House</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <div class="search-field">
+
+                            <label for="priceRange">Price Range</label>
+
+                            <div class="field-input">
+
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                                <select id="priceRange">
+
+                                    <option value="all">Any Price</option>
+
+                                    <option value="0-5000000">Below ₹50 Lakhs</option>
+
+                                    <option value="5000000-10000000">₹50L - ₹1Cr</option>
+
+                                    <option value="10000000-25000000">₹1Cr - ₹2.5Cr</option>
+
+                                    <option value="25000000-50000000">₹2.5Cr - ₹5Cr</option>
+
+                                    <option value="50000000-999999999">Above ₹5Cr</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="search-submit-btn">
+
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            Search Properties
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PROPERTIES -->
+        <section class="properties-section" id="properties">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-subtitle">OUR EXCLUSIVE COLLECTION</span>
+
+                        <h2>Exceptional Properties.<br>Extraordinary Living.</h2>
+
+                    </div>
+
+                    <a href="#properties" class="text-link">
+
+                        Explore All Properties
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="property-filters" id="propertyFilters">
+
+                    <button class="filter-btn active" data-category="all">
+                        All Properties
+                    </button>
+
+                    <button class="filter-btn" data-category="villa">
+                        Villas
+                    </button>
+
+                    <button class="filter-btn" data-category="apartment">
+                        Apartments
+                    </button>
+
+                    <button class="filter-btn" data-category="penthouse">
+                        Penthouses
+                    </button>
+
+                    <button class="filter-btn" data-category="house">
+                        Houses
+                    </button>
+
+                </div>
+
+                <div class="properties-grid" id="propertiesGrid">
+
+                </div>
+
+                <div class="properties-bottom">
+
+                    <p id="resultCount">Discover our exclusive collection.</p>
+
+                    <button class="btn btn-dark" id="loadMoreProperties">
+
+                        Discover More
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="container">
+
+                <div class="about-grid">
+
+                    <div class="about-image-wrapper">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+                            alt="Luxury contemporary home interior"
+                            loading="lazy"
+                        >
+
+                        <div class="about-image-badge">
+
+                            <span>15</span>
+
+                            <p>Years of<br>Excellence</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="about-content">
+
+                        <span class="section-subtitle">ABOUT AURELIA ESTATES</span>
+
+                        <h2>
+
+                            More Than Properties.
+
+                            <span>A Lifestyle Defined.</span>
+
+                        </h2>
+
+                        <p>
+
+                            At Aurelia Estates, we believe that finding
+                            a home is about discovering a place where
+                            your aspirations become reality.
+
+                        </p>
+
+                        <p>
+
+                            With a passion for exceptional architecture
+                            and an uncompromising commitment to service,
+                            we connect discerning buyers with remarkable
+                            properties.
+
+                        </p>
+
+                        <div class="about-highlights">
+
+                            <div>
+
+                                <i class="fa-solid fa-check"></i>
+
+                                <span>Carefully Curated Properties</span>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-check"></i>
+
+                                <span>Personalized Property Advisory</span>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-check"></i>
+
+                                <span>Exceptional Client Experience</span>
+
+                            </div>
+
+                        </div>
+
+                        <a href="#contact" class="btn btn-dark">
+
+                            Discover More About Us
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NEIGHBORHOODS SECTION -->
+        <section class="neighborhood-section" id="neighborhoods">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <span class="section-subtitle">EXPLORE EXCLUSIVE LOCATIONS</span>
+
+                        <h2>Find Your Perfect<br>Neighborhood.</h2>
+
+                    </div>
+
+                    <p>
+
+                        Explore exceptional destinations and
+                        discover the lifestyle that suits you.
+
+                    </p>
+
+                </div>
+
+                <div class="neighborhood-grid">
+
+                    <article class="neighborhood-card neighborhood-large">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85"
+                            alt="Modern architectural city residence"
+                            loading="lazy"
+                        >
+
+                        <div class="neighborhood-overlay">
+
+                            <span>URBAN LIVING</span>
+
+                            <h3>Modern Cityscapes</h3>
+
+                            <a href="#properties" aria-label="Explore city properties">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="neighborhood-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85"
+                            alt="Contemporary luxury villa"
+                            loading="lazy"
+                        >
+
+                        <div class="neighborhood-overlay">
+
+                            <span>PRIVATE RETREATS</span>
+
+                            <h3>Luxury Villas</h3>
+
+                            <a href="#properties" aria-label="Explore villa properties">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="neighborhood-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                            alt="Premium modern residential interiors"
+                            loading="lazy"
+                        >
+
+                        <div class="neighborhood-overlay">
+
+                            <span>CONTEMPORARY SPACES</span>
+
+                            <h3>Premium Residences</h3>
+
+                            <a href="#properties" aria-label="Explore premium residences">
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="services-section" id="services">
+
+            <div class="container">
+
+                <div class="section-heading centered-heading">
+
+                    <span class="section-subtitle">THE AURELIA EXPERIENCE</span>
+
+                    <h2>Beyond Buying & Selling.</h2>
+
+                    <p>
+
+                        Thoughtful guidance and dedicated expertise
+                        at every step of your property journey.
+
+                    </p>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-house-chimney"></i>
+
+                        </div>
+
+                        <span>01</span>
+
+                        <h3>Property Acquisition</h3>
+
+                        <p>
+
+                            Discover extraordinary properties
+                            selected around your requirements.
+
+                        </p>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-key"></i>
+
+                        </div>
+
+                        <span>02</span>
+
+                        <h3>Property Sales</h3>
+
+                        <p>
+
+                            Strategic property marketing and
+                            professional selling assistance.
+
+                        </p>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-chart-line"></i>
+
+                        </div>
+
+                        <span>03</span>
+
+                        <h3>Investment Advisory</h3>
+
+                        <p>
+
+                            Explore property opportunities
+                            with informed market insights.
+
+                        </p>
+
+                    </article>
+
+                    <article class="service-card">
+
+                        <div class="service-icon">
+
+                            <i class="fa-solid fa-handshake"></i>
+
+                        </div>
+
+                        <span>04</span>
+
+                        <h3>Personal Consultation</h3>
+
+                        <p>
+
+                            Receive dedicated assistance
+                            throughout your property journey.
+
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MORTGAGE CALCULATOR -->
+        <section class="calculator-section" id="calculator">
+
+            <div class="container">
+
+                <div class="calculator-wrapper">
+
+                    <div class="calculator-content">
+
+                        <span class="section-subtitle">PLAN YOUR NEXT MOVE</span>
+
+                        <h2>Make Your Dream Home a Reality.</h2>
+
+                        <p>
+
+                            Explore your estimated monthly payments
+                            with our simple mortgage calculator.
+
+                        </p>
+
+                        <div class="calculator-decoration">
+
+                            <i class="fa-solid fa-calculator"></i>
+
+                        </div>
+
+                    </div>
+
+                    <div class="calculator-box">
+
+                        <h3>Mortgage Calculator</h3>
+
+                        <div class="calculator-field">
+
+                            <label for="homePrice">Property Price (₹)</label>
+
+                            <input
+                                type="number"
+                                id="homePrice"
+                                value="7500000"
+                                min="1"
+                            >
+
+                        </div>
+
+                        <div class="calculator-field">
+
+                            <label for="downPayment">Down Payment (₹)</label>
+
+                            <input
+                                type="number"
+                                id="downPayment"
+                                value="1500000"
+                                min="0"
+                            >
+
+                        </div>
+
+                        <div class="calculator-field">
+
+                            <label for="interestRate">Annual Interest Rate (%)</label>
+
+                            <input
+                                type="number"
+                                id="interestRate"
+                                value="8.5"
+                                min="0"
+                                step="0.1"
+                            >
+
+                        </div>
+
+                        <div class="calculator-field">
+
+                            <label for="loanTenure">Loan Tenure (Years)</label>
+
+                            <select id="loanTenure">
+
+                                <option value="10">10 Years</option>
+
+                                <option value="15">15 Years</option>
+
+                                <option value="20" selected>20 Years</option>
+
+                                <option value="25">25 Years</option>
+
+                                <option value="30">30 Years</option>
+
+                            </select>
+
+                        </div>
+
+                        <button class="btn btn-dark calculator-btn" id="calculateMortgage">
+
+                            Calculate Monthly Payment
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                        <div class="calculator-result">
+
+                            <span>Estimated Monthly Payment</span>
+
+                            <h3 id="monthlyPayment">₹0</h3>
+
+                            <p id="loanSummary">Your estimated payment will appear here.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials-section" id="testimonials">
+
+            <div class="container">
+
+                <div class="section-heading centered-heading">
+
+                    <span class="section-subtitle">CLIENT STORIES</span>
+
+                    <h2>Experiences That Speak.</h2>
+
+                    <p>Discover what our clients say about their experience.</p>
+
+                </div>
+
+                <div class="testimonial-slider" id="testimonialSlider">
+
+                    <div class="testimonial-card">
+
+                        <div class="testimonial-stars">
+
+                            ★★★★★
+
+                        </div>
+
+                        <blockquote>
+
+                            "The entire experience was seamless.
+                            Their attention to detail and understanding
+                            of our requirements made finding our dream
+                            home an absolute pleasure."
+
+                        </blockquote>
+
+                        <div class="testimonial-author">
+
+                            <div class="author-avatar">RK</div>
+
+                            <div>
+
+                                <h4>Rahul Kumar</h4>
+
+                                <span>Property Buyer</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="testimonial-controls">
+
+                        <button id="testimonialPrev" aria-label="Previous testimonial">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                        </button>
+
+                        <span id="testimonialCounter">01 / 03</span>
+
+                        <button id="testimonialNext" aria-label="Next testimonial">
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-wrapper">
+
+                    <div class="contact-content">
+
+                        <span class="section-subtitle">LET'S CONNECT</span>
+
+                        <h2>Your Next Chapter Starts Here.</h2>
+
+                        <p>
+
+                            Whether you are searching for your dream home
+                            or exploring new property opportunities,
+                            our team is ready to assist you.
+
+                        </p>
+
+                        <div class="contact-details">
+
+                            <div>
+
+                                <i class="fa-solid fa-envelope"></i>
+
+                                <span>hello@aureliaestates.com</span>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-phone"></i>
+
+                                <span>+91 98XXX XXXXX</span>
+
+                            </div>
+
+                            <div>
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                <span>Chennai, Tamil Nadu, India</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+
+                        <h3>Let's Talk About Your Property.</h3>
+
+                        <div class="form-group">
+
+                            <label for="contactName">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="contactName"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="contactEmail">Email Address</label>
+
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                placeholder="Enter your email"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="contactPhone">Phone Number</label>
+
+                            <input
+                                type="tel"
+                                id="contactPhone"
+                                placeholder="Enter your phone number"
+                            >
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="contactMessage">Your Message</label>
+
+                            <textarea
+                                id="contactMessage"
+                                rows="4"
+                                placeholder="Tell us what you are looking for..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+                        <button type="submit" class="btn btn-dark contact-submit">
+
+                            Send Inquiry
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                        <p class="form-message" id="formMessage"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-main">
+
+                <div class="footer-brand">
+
+                    <a href="#home" class="brand-logo">
+
+                        <span class="logo-icon">
+
+                            <i class="fa-solid fa-building"></i>
+
+                        </span>
+
+                        <span class="logo-text">
+
+                            AURELIA
+
+                            <small>ESTATES</small>
+
+                        </span>
+
+                    </a>
+
+                    <p>
+
+                        Redefining extraordinary living through
+                        exceptional properties and meaningful experiences.
+
+                    </p>
+
+                    <div class="social-links">
+
+                        <a href="#" aria-label="Instagram">
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                        </a>
+
+                        <a href="#" aria-label="Facebook">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                        </a>
+
+                        <a href="#" aria-label="LinkedIn">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+                        <a href="#" aria-label="Pinterest">
+
+                            <i class="fa-brands fa-pinterest-p"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Explore</h4>
+
+                    <a href="#home">Home</a>
+
+                    <a href="#properties">Properties</a>
+
+                    <a href="#about">About Us</a>
+
+                    <a href="#neighborhoods">Locations</a>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h4>Services</h4>
+
+                    <a href="#services">Property Buying</a>
+
+                    <a href="#services">Property Selling</a>
+
+                    <a href="#services">Investment Advisory</a>
+
+                    <a href="#calculator">Mortgage Calculator</a>
+
+                </div>
+
+                <div class="footer-newsletter">
+
+                    <h4>Stay Inspired.</h4>
+
+                    <p>Receive exclusive property updates and insights.</p>
+
+                    <form id="newsletterForm">
+
+                        <input
+                            type="email"
+                            id="newsletterEmail"
+                            placeholder="Your email address"
+                            required
+                        >
+
+                        <button type="submit" aria-label="Subscribe">
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </form>
+
+                    <p id="newsletterMessage"></p>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+
+                    © <span id="currentYear">2026</span> Aurelia Estates.
+                    All Rights Reserved.
+
+                </p>
+
+                <div>
+
+                    <a href="#contact">Privacy Policy</a>
+
+                    <a href="#contact">Terms & Conditions</a>
+
+                </div>
+
+                <a href="#home" class="back-to-top" aria-label="Back to top">
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Property Quick View Modal -->
+    <div class="quick-view-overlay">
+        <div class="quick-view-modal">
+            <button class="quick-view-close" type="button" aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="quick-view-content"></div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="js/properties.js"></script>
+
+    <script src="js/search.js"></script>
+
+    <script src="js/calculator.js"></script>
+
+    <script src="js/testimonials.js"></script>
+
+    <script src="js/wishlist.js"></script>
+
+    <script src="js/theme.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
+
+    

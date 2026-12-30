@@ -1,0 +1,635 @@
+/* =========================================================
+   AURELIA ESTATES
+   PREMIUM UI COMPONENTS
+   FILE: components.css
+========================================================= */
+
+/* =========================================================
+   01. PROPERTY CARD ENHANCEMENTS
+========================================================= */
+
+.property-card {
+    position: relative;
+    isolation: isolate;
+}
+
+.property-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid transparent;
+    pointer-events: none;
+    transition: border-color 0.4s ease;
+}
+
+.property-card:hover::after {
+    border-color: var(--primary-color);
+}
+
+.property-image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.25),
+        transparent 55%
+    );
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.property-card:hover .property-image-wrapper::after {
+    opacity: 1;
+}
+
+.property-badge {
+    z-index: 2;
+}
+
+.property-wishlist {
+    z-index: 3;
+    cursor: pointer;
+}
+
+.property-wishlist.active i {
+    color: #ffffff;
+}
+
+.property-card .property-content {
+    position: relative;
+    z-index: 2;
+}
+
+.property-price-wrapper {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.property-price-label {
+    color: var(--text-light);
+    font-size: 10px;
+}
+
+/* =========================================================
+   02. PROPERTY QUICK VIEW
+========================================================= */
+
+.quick-view-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 5000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+}
+
+.quick-view-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.quick-view-modal {
+    position: relative;
+    width: 100%;
+    max-width: 950px;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: var(--white-color);
+    transform: translateY(30px) scale(0.97);
+    transition: transform 0.4s ease;
+}
+
+.quick-view-overlay.active .quick-view-modal {
+    transform: translateY(0) scale(1);
+}
+
+.quick-view-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 5;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dark-color);
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.quick-view-close:hover {
+    background: var(--primary-color);
+    transform: rotate(90deg);
+}
+
+.quick-view-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.quick-view-image {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    object-fit: cover;
+}
+
+.quick-view-details {
+    padding: 45px 35px;
+}
+
+.quick-view-details h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.quick-view-details p {
+    font-size: 12px;
+    line-height: 2;
+}
+
+.quick-view-price {
+    display: block;
+    margin: 20px 0;
+    color: var(--primary-dark);
+    font-family: var(--heading-font);
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.quick-view-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.quick-view-features span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-light);
+    font-size: 11px;
+}
+
+.quick-view-features i {
+    color: var(--primary-color);
+}
+
+/* =========================================================
+   03. WISHLIST COMPONENT
+========================================================= */
+
+.wishlist-panel {
+    position: fixed;
+    top: 0;
+    right: -450px;
+    z-index: 4000;
+    width: 420px;
+    max-width: 100%;
+    height: 100vh;
+    padding: 30px;
+    background: var(--white-color);
+    box-shadow: -10px 0 40px rgba(0, 0, 0, 0.15);
+    transition: right 0.4s ease;
+    overflow-y: auto;
+}
+
+.wishlist-panel.active {
+    right: 0;
+}
+
+.wishlist-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.wishlist-header h3 {
+    font-size: 25px;
+}
+
+.wishlist-close {
+    width: 38px;
+    height: 38px;
+    background: var(--section-bg);
+    color: var(--text-color);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.wishlist-close:hover {
+    background: var(--primary-color);
+    color: #ffffff;
+}
+
+.wishlist-items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 25px;
+}
+
+.wishlist-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.wishlist-item img {
+    width: 95px;
+    height: 85px;
+    object-fit: cover;
+}
+
+.wishlist-item-info {
+    flex: 1;
+}
+
+.wishlist-item-info h4 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.wishlist-item-info p {
+    color: var(--primary-dark);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.wishlist-remove {
+    width: 32px;
+    height: 32px;
+    background: var(--section-bg);
+    color: #b85c50;
+    transition: all 0.3s ease;
+}
+
+.wishlist-remove:hover {
+    background: #b85c50;
+    color: #ffffff;
+}
+
+.wishlist-empty {
+    padding: 70px 15px;
+    text-align: center;
+}
+
+.wishlist-empty i {
+    color: var(--primary-color);
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.wishlist-empty h4 {
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.wishlist-empty p {
+    font-size: 12px;
+}
+
+/* =========================================================
+   04. NOTIFICATION TOAST
+========================================================= */
+
+.toast-container {
+    position: fixed;
+    top: 110px;
+    right: 25px;
+    z-index: 8000;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    pointer-events: none;
+}
+
+.toast-message {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 260px;
+    max-width: 350px;
+    padding: 17px 20px;
+    background: var(--dark-color);
+    color: #ffffff;
+    box-shadow: var(--shadow-lg);
+    border-left: 3px solid var(--primary-color);
+    font-size: 12px;
+    opacity: 0;
+    transform: translateX(30px);
+    animation: toastEnter 0.4s ease forwards;
+}
+
+.toast-message i {
+    color: var(--primary-light);
+    font-size: 16px;
+}
+
+.toast-message.hide {
+    animation: toastExit 0.3s ease forwards;
+}
+
+/* =========================================================
+   05. CUSTOM FORM VALIDATION
+========================================================= */
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+    border-color: #d45b50;
+}
+
+.form-error {
+    display: block;
+    margin-top: 6px;
+    color: #d45b50;
+    font-size: 10px;
+}
+
+.form-success {
+    color: #3b9162;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+/* =========================================================
+   06. SEARCH RESULT COMPONENT
+========================================================= */
+
+.search-results-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+    background: var(--section-bg);
+    border-left: 3px solid var(--primary-color);
+}
+
+.search-results-info p {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.clear-search-btn {
+    padding: 8px 14px;
+    background: var(--dark-color);
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.clear-search-btn:hover {
+    background: var(--primary-color);
+}
+
+/* =========================================================
+   07. TESTIMONIAL SLIDER COMPONENT
+========================================================= */
+
+.testimonial-card {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.testimonial-card.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.testimonial-card.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================================
+   08. FLOATING CONTACT BUTTON
+========================================================= */
+
+.floating-contact {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 900;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--primary-color);
+    color: #ffffff;
+    font-size: 22px;
+    box-shadow: 0 8px 25px rgba(185, 154, 98, 0.35);
+    transition: all 0.3s ease;
+}
+
+.floating-contact:hover {
+    background: var(--dark-color);
+    transform: translateY(-5px);
+}
+
+/* =========================================================
+   09. SECTION DIVIDER
+========================================================= */
+
+.section-divider {
+    width: 60px;
+    height: 2px;
+    margin: 20px 0;
+    background: var(--primary-color);
+}
+
+.section-divider.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================================
+   10. IMAGE HOVER EFFECTS
+========================================================= */
+
+.image-reveal {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-reveal img {
+    transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.image-reveal:hover img {
+    transform: scale(1.1);
+}
+
+.image-reveal::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        transparent 45%,
+        rgba(185, 154, 98, 0.15)
+    );
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.image-reveal:hover::after {
+    opacity: 1;
+}
+
+/* =========================================================
+   11. SCROLL PROGRESS INDICATOR
+========================================================= */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 0;
+    height: 3px;
+    background: var(--primary-color);
+    transition: width 0.1s linear;
+}
+
+/* =========================================================
+   12. DARK MODE COMPONENT SUPPORT
+========================================================= */
+
+body.dark-theme .quick-view-modal,
+body.dark-theme .wishlist-panel {
+    background: var(--section-bg);
+}
+
+body.dark-theme .quick-view-close {
+    background: var(--dark-color);
+    color: #ffffff;
+}
+
+body.dark-theme .wishlist-close,
+body.dark-theme .wishlist-remove {
+    background: #303029;
+    color: var(--text-color);
+}
+
+body.dark-theme .search-results-info {
+    background: #292923;
+}
+
+body.dark-theme .testimonial-controls button {
+    background: #292923;
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+/* =========================================================
+   13. COMPONENT RESPONSIVE BASICS
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .quick-view-content {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view-image {
+        min-height: 250px;
+        height: 250px;
+    }
+
+    .quick-view-details {
+        padding: 30px 22px;
+    }
+
+    .quick-view-details h2 {
+        font-size: 26px;
+    }
+
+    .wishlist-panel {
+        width: 100%;
+        right: -100%;
+    }
+
+    .toast-container {
+        left: 15px;
+        right: 15px;
+        top: 85px;
+    }
+
+    .toast-message {
+        width: 100%;
+        min-width: unset;
+        max-width: none;
+    }
+
+    .search-results-info {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .floating-contact {
+        width: 48px;
+        height: 48px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 18px;
+    }
+
+}
+
+/* =========================================================
+   END OF COMPONENT STYLESHEET
+========================================================= */
+
+.property-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.property-details-btn {
+    background: transparent;
+    color: #10100f;
+    border: 1px solid #10100f;
+    padding: 10px 18px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.3s ease;
+}
+
+.property-details-btn:hover {
+    background: #10100f;
+    color: #ffffff;
+}

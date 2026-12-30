@@ -1,0 +1,660 @@
+/* =========================================================
+   AURELIA ESTATES
+   PREMIUM REAL ESTATE ANIMATIONS
+   FILE: animations.css
+========================================================= */
+
+/* =========================================================
+   01. GLOBAL ANIMATION SETTINGS
+========================================================= */
+
+:root {
+    --animation-fast: 0.25s ease;
+    --animation-normal: 0.5s ease;
+    --animation-slow: 0.8s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================================
+   02. PAGE LOADER ANIMATION
+========================================================= */
+
+.page-loader {
+    animation: loaderFadeOut 0.6s ease forwards;
+    animation-delay: 1.5s;
+}
+
+.loader-logo {
+    animation: logoReveal 1s ease both;
+}
+
+.loader-spinner {
+    animation: spinnerRotate 1s linear infinite;
+}
+
+@keyframes loaderFadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+}
+
+@keyframes logoReveal {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spinnerRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================================================
+   03. HERO SECTION ANIMATIONS
+========================================================= */
+
+.hero-content {
+    animation: heroContentReveal 1s ease both;
+}
+
+.hero-title {
+    animation: heroTextReveal 0.9s ease both;
+    animation-delay: 0.2s;
+}
+
+.hero-description {
+    animation: heroTextReveal 0.9s ease both;
+    animation-delay: 0.4s;
+}
+
+.hero-actions {
+    animation: heroTextReveal 0.9s ease both;
+    animation-delay: 0.6s;
+}
+
+.hero-image {
+    animation: heroImageReveal 1.2s ease both;
+    animation-delay: 0.3s;
+}
+
+@keyframes heroContentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroTextReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroImageReveal {
+    from {
+        opacity: 0;
+        transform: scale(1.08);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* =========================================================
+   04. FLOATING ELEMENTS
+========================================================= */
+
+.floating-element {
+    animation: floatingMotion 5s ease-in-out infinite;
+}
+
+.floating-element:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.floating-element:nth-child(3) {
+    animation-delay: 2s;
+}
+
+@keyframes floatingMotion {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* =========================================================
+   05. HEADER ANIMATIONS
+========================================================= */
+
+.site-header {
+    transition:
+        background var(--animation-normal),
+        box-shadow var(--animation-normal),
+        padding var(--animation-normal);
+}
+
+.site-header.scrolled {
+    animation: headerDrop 0.5s ease both;
+}
+
+@keyframes headerDrop {
+    from {
+        transform: translateY(-15px);
+        opacity: 0.7;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.nav-link {
+    position: relative;
+    transition: color var(--animation-fast);
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: width var(--animation-normal);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* =========================================================
+   06. BUTTON ANIMATIONS
+========================================================= */
+
+.btn,
+button {
+    transition:
+        transform var(--animation-fast),
+        box-shadow var(--animation-fast),
+        background var(--animation-fast),
+        color var(--animation-fast);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+}
+
+.btn-outline:hover {
+    transform: translateY(-3px);
+}
+
+/* =========================================================
+   07. PROPERTY CARD ANIMATIONS
+========================================================= */
+
+.property-card {
+    transition:
+        transform 0.45s ease,
+        box-shadow 0.45s ease,
+        border-color 0.45s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.12);
+}
+
+.property-card img {
+    transition: transform 0.7s ease;
+}
+
+.property-card:hover img {
+    transform: scale(1.06);
+}
+
+.property-badge {
+    animation: badgeAppear 0.5s ease both;
+}
+
+@keyframes badgeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   08. IMAGE HOVER EFFECTS
+========================================================= */
+
+.image-hover {
+    overflow: hidden;
+}
+
+.image-hover img {
+    transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.image-hover:hover img {
+    transform: scale(1.08);
+}
+
+/* =========================================================
+   09. SECTION REVEAL ANIMATIONS
+========================================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: all 0.8s ease;
+}
+
+.reveal-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.92);
+    transition: all 0.8s ease;
+}
+
+.reveal-scale.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* =========================================================
+   10. SEARCH SECTION ANIMATIONS
+========================================================= */
+
+.property-search-form {
+    transition:
+        transform var(--animation-normal),
+        box-shadow var(--animation-normal);
+}
+
+.property-search-form:focus-within {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.property-search-form input,
+.property-search-form select {
+    transition: border-color var(--animation-fast);
+}
+
+.property-search-form input:focus,
+.property-search-form select:focus {
+    border-color: var(--primary-color);
+}
+
+/* =========================================================
+   11. STATISTICS COUNTER ANIMATION
+========================================================= */
+
+.stat-item {
+    transition: transform var(--animation-normal);
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    transition: color var(--animation-normal);
+}
+
+/* =========================================================
+   12. SERVICE CARD ANIMATIONS
+========================================================= */
+
+.service-card {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.09);
+}
+
+.service-icon {
+    transition:
+        transform 0.4s ease,
+        background var(--animation-normal);
+}
+
+.service-card:hover .service-icon {
+    transform: rotateY(180deg);
+}
+
+/* =========================================================
+   13. TESTIMONIAL ANIMATIONS
+========================================================= */
+
+.testimonial-card {
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-avatar {
+    transition: transform var(--animation-normal);
+}
+
+.testimonial-card:hover .testimonial-avatar {
+    transform: scale(1.08);
+}
+
+/* =========================================================
+   14. QUICK VIEW MODAL ANIMATION
+========================================================= */
+
+.quick-view-overlay {
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.35s ease,
+        visibility 0.35s ease;
+}
+
+.quick-view-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.quick-view-modal {
+    transform: translateY(30px) scale(0.96);
+    opacity: 0;
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
+}
+
+.quick-view-overlay.active .quick-view-modal {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+.quick-view-close {
+    transition:
+        transform var(--animation-fast),
+        background var(--animation-fast);
+}
+
+.quick-view-close:hover {
+    transform: rotate(90deg);
+}
+
+/* =========================================================
+   15. WISHLIST PANEL ANIMATION
+========================================================= */
+
+.wishlist-panel {
+    transform: translateX(100%);
+    transition: transform 0.45s ease;
+}
+
+.wishlist-panel.active {
+    transform: translateX(0);
+}
+
+.wishlist-item {
+    animation: wishlistItemAppear 0.4s ease both;
+}
+
+@keyframes wishlistItemAppear {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================================================
+   16. TOAST NOTIFICATION ANIMATION
+========================================================= */
+
+.toast-message {
+    animation: toastSlideIn 0.4s ease both;
+}
+
+.toast-message.hide {
+    animation: toastSlideOut 0.35s ease both;
+}
+
+@keyframes toastSlideIn {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes toastSlideOut {
+    to {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+}
+
+/* =========================================================
+   17. FLOATING CONTACT ANIMATION
+========================================================= */
+
+.floating-contact {
+    animation: contactPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes contactPulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.12);
+    }
+
+    50% {
+        box-shadow: 0 0 0 12px rgba(0, 0, 0, 0);
+    }
+}
+
+/* =========================================================
+   18. SCROLL PROGRESS ANIMATION
+========================================================= */
+
+.scroll-progress {
+    transition: width 0.1s linear;
+}
+
+/* =========================================================
+   19. FORM VALIDATION ANIMATIONS
+========================================================= */
+
+.form-control {
+    transition:
+        border-color var(--animation-fast),
+        box-shadow var(--animation-fast);
+}
+
+.form-control.error {
+    animation: inputShake 0.35s ease;
+    border-color: #dc3545;
+}
+
+.form-control.success {
+    border-color: #198754;
+}
+
+@keyframes inputShake {
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-4px);
+    }
+
+    75% {
+        transform: translateX(4px);
+    }
+}
+
+/* =========================================================
+   20. DARK MODE TRANSITIONS
+========================================================= */
+
+body,
+.site-header,
+.property-card,
+.service-card,
+.testimonial-card,
+.site-footer {
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease,
+        border-color 0.4s ease;
+}
+
+/* =========================================================
+   21. RESPONSIVE ANIMATION ADJUSTMENTS
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .hero-content,
+    .hero-image {
+        animation-duration: 0.7s;
+    }
+
+    .property-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .service-card:hover {
+        transform: translateY(-4px);
+    }
+
+    .reveal-left,
+    .reveal-right {
+        transform: translateY(25px);
+    }
+
+    .reveal-left.active,
+    .reveal-right.active {
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================================================
+   22. ACCESSIBILITY: REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale {
+        opacity: 1;
+        transform: none;
+    }
+
+}

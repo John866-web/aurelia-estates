@@ -1,0 +1,713 @@
+/* =========================================================
+   AURELIA ESTATES
+   PREMIUM REAL ESTATE RESPONSIVE STYLESHEET
+   FILE: responsive.css
+========================================================= */
+
+/* =========================================================
+   01. LARGE DESKTOP (1400px)
+========================================================= */
+
+@media (max-width: 1400px) {
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 5vw, 5rem);
+    }
+
+    .properties-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+
+    .services-grid {
+        gap: 25px;
+    }
+
+}
+
+/* =========================================================
+   02. LAPTOP (1200px)
+========================================================= */
+
+@media (max-width: 1200px) {
+
+    .hero-section {
+        min-height: 650px;
+    }
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+    .hero-title {
+        font-size: 3.8rem;
+    }
+
+    .properties-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        gap: 45px;
+    }
+
+    .neighborhood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* =========================================================
+   03. TABLET (992px)
+========================================================= */
+
+@media (max-width: 992px) {
+
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        font-size: 2.6rem;
+    }
+
+    .site-header {
+        padding: 18px 0;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding: 150px 0 90px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .hero-content {
+        max-width: 750px;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 7vw, 4.5rem);
+    }
+
+    .hero-image {
+        min-height: 450px;
+    }
+
+    .property-search-section {
+        margin-top: 0;
+        padding: 35px 0;
+    }
+
+    .property-search-form {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .about-content {
+        max-width: 750px;
+    }
+
+    .calculator-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .testimonial-container {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+}
+
+/* =========================================================
+   04. SMALL TABLET (768px)
+========================================================= */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+
+    .section-description {
+        font-size: 0.95rem;
+    }
+
+    .hero-section {
+        padding: 125px 0 70px;
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 9vw, 3.8rem);
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        min-height: 350px;
+    }
+
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .property-search-form {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .properties-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .property-card {
+        border-radius: 12px;
+    }
+
+    .property-card img {
+        height: 220px;
+    }
+
+    .property-card-content {
+        padding: 18px;
+    }
+
+    .property-card-title {
+        font-size: 1.1rem;
+    }
+
+    .neighborhood-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .neighborhood-card {
+        min-height: 220px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .service-card {
+        padding: 25px 20px;
+    }
+
+    .footer-grid {
+        gap: 35px;
+    }
+
+    .quick-view-modal {
+        width: 92%;
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+}
+
+/* =========================================================
+   05. MOBILE DEVICES (576px)
+========================================================= */
+
+@media (max-width: 576px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .section-title {
+        font-size: 1.9rem;
+    }
+
+    .section-header {
+        margin-bottom: 35px;
+    }
+
+    .site-header {
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 1.35rem;
+    }
+
+    .hero-section {
+        padding: 110px 0 55px;
+    }
+
+    .hero-title {
+        font-size: 2.7rem;
+        line-height: 1.12;
+    }
+
+    .hero-description {
+        font-size: 0.92rem;
+        line-height: 1.7;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-image {
+        min-height: 280px;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .hero-stat {
+        min-width: 40%;
+    }
+
+    .property-search-section {
+        padding: 25px 0;
+    }
+
+    .search-heading {
+        font-size: 1.5rem;
+    }
+
+    .properties-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .property-card img {
+        height: 240px;
+    }
+
+    .property-card-content {
+        padding: 20px;
+    }
+
+    .property-card-footer {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .about-image {
+        min-height: 280px;
+    }
+
+    .about-content h2 {
+        font-size: 2rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .neighborhood-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .neighborhood-card {
+        min-height: 250px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 28px 22px;
+    }
+
+    .calculator-form {
+        padding: 25px 20px;
+    }
+
+    .calculator-results {
+        padding: 25px 20px;
+    }
+
+    .testimonial-card {
+        padding: 25px 20px;
+    }
+
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .quick-view-modal {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .quick-view-content {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view-image {
+        min-height: 220px;
+    }
+
+    .wishlist-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .floating-contact {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
+
+/* =========================================================
+   06. EXTRA SMALL DEVICES (400px)
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .section-title {
+        font-size: 1.7rem;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .hero-image {
+        min-height: 230px;
+    }
+
+    .hero-stats {
+        gap: 15px;
+    }
+
+    .hero-stat {
+        min-width: 100%;
+    }
+
+    .property-card img {
+        height: 210px;
+    }
+
+    .property-card-content {
+        padding: 16px;
+    }
+
+    .btn {
+        padding: 12px 18px;
+        font-size: 0.85rem;
+    }
+
+    .section-description {
+        font-size: 0.88rem;
+    }
+
+}
+
+/* =========================================================
+   07. LANDSCAPE MOBILE DEVICES
+========================================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero-section {
+        min-height: auto;
+        padding: 100px 0 50px;
+    }
+
+    .hero-image {
+        min-height: 250px;
+    }
+
+    .page-loader {
+        min-height: 100vh;
+    }
+
+}
+
+/* =========================================================
+   08. TOUCH DEVICE OPTIMIZATION
+========================================================= */
+
+@media (hover: none) {
+
+    .property-card:hover,
+    .service-card:hover,
+    .btn:hover {
+        transform: none;
+    }
+
+    .property-card:hover img {
+        transform: none;
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+}
+
+/* =========================================================
+   09. PRINT OPTIMIZATION
+========================================================= */
+
+@media print {
+
+    .site-header,
+    .site-footer,
+    .floating-contact,
+    .scroll-progress,
+    .page-loader,
+    .menu-toggle,
+    .property-search-section {
+        display: none !important;
+    }
+
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .section-padding {
+        padding: 25px 0;
+    }
+
+    .property-card {
+        break-inside: avoid;
+        box-shadow: none;
+    }
+
+}
+
+/* PROPERTY CARD FIX */
+.property-card {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.property-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.wishlist-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    left: auto;
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.property-card-content {
+    padding: 22px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.property-description {
+    min-height: 66px;
+}
+
+.property-card-footer {
+    margin-top: auto;
+}
+
+.property-price {
+    font-family: "DM Sans", sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    padding-left: 2px;
+    overflow: visible;
+}
+
+.quick-view-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Testimonial fix */
+#testimonials,
+.testimonials,
+.testimonial-section {
+    padding: 90px 0 70px;
+}
+
+.testimonial-card {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 55px 65px 45px;
+    text-align: center;
+}
+
+.testimonial-card blockquote,
+.testimonial-quote,
+.testimonial-text {
+    max-width: 720px;
+    margin: 25px auto 35px;
+    font-size: 27px;
+    line-height: 1.55;
+}
+
+.testimonial-author,
+.testimonial-user,
+.testimonial-client {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: left;
+}
+
+.testimonial-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 32px;
+}
+
+.testimonial-controls button,
+.testimonial-prev,
+.testimonial-next {
+    width: 46px;
+    height: 46px;
+    background: #ffffff;
+    border: 1px solid #e3ded2;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.testimonial-controls button:hover,
+.testimonial-prev:hover,
+.testimonial-next:hover {
+    background: #10100f;
+    color: #ffffff;
+    border-color: #10100f;
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        padding: 40px 25px 35px;
+    }
+
+    .testimonial-card blockquote,
+    .testimonial-quote,
+    .testimonial-text {
+        font-size: 21px;
+    }
+}
+
+.testimonial-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #10100f;
+    color: #d8bd83;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
